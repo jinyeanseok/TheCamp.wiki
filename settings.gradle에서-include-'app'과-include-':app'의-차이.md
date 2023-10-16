@@ -13,8 +13,11 @@ As an example, the path a:b adds a project with path :a:b, name b and project di
 
 하지만 프로젝트 구조가
 
+```
 rootProject
 -app
  -test
 -core
+```
+
 와 같은 구조일 때 `include 'app:test'`와 같이 작성해야 합니다.
