@@ -56,3 +56,13 @@ See how to declare [dependencies between subprojects](https://docs.gradle.org/cu
 | \--- 프로젝트 ':services:webservice' 
 \--- 프로젝트 ':shared' 
 ```
+
+다른 프로젝트를 참조할 때는
+```
+include("TheCamp:test")
+```
+와 같이 사용하지만 루트 프로젝트 그대로 사용하는 경우 
+
+```
+include("TheCamp:test")
+```
